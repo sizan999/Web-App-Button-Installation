@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web App (Button) Installation</title>
+
+    <!-- web app button installation -->
+    <link rel="manifest" href="/Tea-House/manifest.json">
+    <meta name="theme-color" content="#0f172a">
+</head>
+
+<body>
+    <h1>Hi I Am Sizan</h1>
+    <!-- web app installation -->
+    <script>
+        if ("serviceWorker" in navigator) {
+            navigator.serviceWorker
+                .register("/Tea-House/service-worker.js")
+                .then(() => console.log("Service Worker Registered"));
+        }
+    </script>
+
+</body>
+
+</html>
